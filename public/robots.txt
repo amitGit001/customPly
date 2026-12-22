@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://custom-ply.vercel.app/sitemap.xml
